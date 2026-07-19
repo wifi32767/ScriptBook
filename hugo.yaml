@@ -108,3 +108,15 @@ menu:
     - name: 首页
       url: /
       weight: 1
+    - name: 大纲
+      url: /outline/
+      weight: 2
+    - name: 孤段
+      url: /segment/
+      weight: 3
+    - name: 人设
+      url: /character/
+      weight: 4
+    - name: 试作品
+      url: /trial/
+      weight: 5
