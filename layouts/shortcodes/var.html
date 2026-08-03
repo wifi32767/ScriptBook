@@ -1,0 +1,16 @@
+{{/*
+  用法：{{< var "product.name" >}} 
+        或 {{< var "company.email" >}}
+        或遍历列表：{{< var "social_links" >}}
+*/}}
+{{ $path := .Get 0 }}
+{{ $keys := split $path "." }}
+{{ $value := .Site.Data.variables }}
+
+{{ range $keys }}
+  {{ if $value }}
+    {{ $value = index $value . }}
+  {{ end }}
+{{ end }}
+
+{{ $value }}

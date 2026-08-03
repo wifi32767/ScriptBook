@@ -1,7 +1,7 @@
 {
 	"version": 3,
 	"file": "main.css",
-	"sourceRoot": "/home/wifi32767/Bookshelf/SpellBook",
+	"sourceRoot": "/home/wifi32767/Bookshelf/ScriptBook",
 	"sources": [
 		"/home/wifi32767/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/google/docsy/theme@v0.0.0-20260614000341-acf3453bdf56/assets/scss/main.scss",
 		"../../.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/google/docsy/theme@v0.0.0-20260614000341-acf3453bdf56/assets/scss/td/_main.scss",
